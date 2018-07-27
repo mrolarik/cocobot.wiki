@@ -2,7 +2,7 @@
 ทดสอบสั่งงานให้ CocoBot วิ่งโดยใช้แอปพลิเคชัน Blynk สั่งงานผ่านไปยัง NodeMCU 
 
 ## Arduino code
-* Download: https://github.com/mrolarik/cocobot/blob/master/arduino-program/Nodemcu.ino
+* Download: https://github.com/mrolarik/cocobot/blob/master/arduino-program/CocoBot-NodeMCU-Blynk.ino  
 
 ## Blynk  
 * ตัวอย่างการกำหนดปุ่มใน Blynk  
