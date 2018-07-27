@@ -9,7 +9,10 @@ CocoBot เป็นหุ่นยนต์ที่ออกแบบให้
 - x1 Power switch
 - x1 Toggle switch
 
-![CocoBot](https://github.com/mrolarik/cocobot/blob/master/cocobot-image/cocobot-05.jpg "CocoBot")
+![CocoBot](https://github.com/mrolarik/cocobot/blob/master/cocobot-image/cocobot-05.jpg "CocoBot")  
+  
+## Program  
+* [using Blynk application to control NodeMCU ESP8266](https://github.com/mrolarik/cocobot/wiki/using-Blynk-application-to-control-NodeMCU-ESP8266)  
   
 ![CocoBot](https://github.com/mrolarik/cocobot/blob/master/cocobot-image/cocobot-04.jpg "CocoBot")
 
