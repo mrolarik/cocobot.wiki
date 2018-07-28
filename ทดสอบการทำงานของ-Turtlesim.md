@@ -14,7 +14,21 @@ $ rosrun turtlesim turtlesim_node
 $ rosrun turtlesim turtle_teleop_key
 ```
 ![turtle_teleop_key](https://github.com/mrolarik/cocobot/blob/master/cocobot-image/turtlesim/turtlesim-03.png)
+* สามารถดูตำแหน่ง x,y,z ของหุ่นเต่าจำลอง โดยพิมพ์คำสั่ง
+```
+$ rostopic echo /turtle1/cmd_vel
+```
+![cmd_vel](https://github.com/mrolarik/cocobot/blob/master/cocobot-image/turtlesim/turtlesim-04-cmd_vel.png)
+* นอกจากดูตำแหน่ง x,y,z ยังสามารถดูตำแหน่ง theta, linear_velocity และ angular_velocity โดยใช้คำสั่ง
+```
+$ rostopic echo /turtle1/pose
+```
+* สามารถเปิด GUI เพื่อแสดงกราฟแสดงการทำงานของ package (pkg) 
 
+```
+$ rosrun rqt_graph rqt_graph
+```
+![rqt_graph](https://github.com/mrolarik/cocobot/blob/master/cocobot-image/turtlesim/turtlesim-06-rqt_graph.png)
   
 * ดูรายละเอียด Turtlesim เพิ่มเติมได้จากเว็บไซต์ http://wiki.ros.org/turtlesim
 * ดูวิดีโอการทำงานของ Turtlesim ได้จาก youtube https://www.youtube.com/watch?v=PlS6YCu5CT4&t=84s
