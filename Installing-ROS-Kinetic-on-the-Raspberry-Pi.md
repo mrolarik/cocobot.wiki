@@ -89,3 +89,5 @@ roscore
 หน้าจอ Terminal แสดงการทำงานของ roscore  
 ![roscore](https://myrobod.files.wordpress.com/2018/02/ros_test_1.png?w=723)
 
+## บทความเกี่ยวกับ ROS ภาษาไทย
+* https://myrobod.wordpress.com/
