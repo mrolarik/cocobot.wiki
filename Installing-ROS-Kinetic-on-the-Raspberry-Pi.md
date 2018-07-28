@@ -15,4 +15,6 @@
 ## การติดตั้ง ROS - ROS Kinetic Kame
 * การติดตั้ง ROS นั้นต้องทำผ่านหน้าจอ Terminal โดยพิมพ์คำสั่งผ่าน command line 
 * สามารถอ่านรายละเอียดต่าง ๆ เช่น Tutorial, Documentaion หรือ Installing and Configuring ROS Environment ได้จากเว็บไซต์ http://wiki.ros.org
-*
+* เริ่มต้นให้เข้าไปที่เว็บไซต์ http://wiki.ros.org/ROS/Installation เพื่อเลือกเวอร์ชันของ ROS ที่จะติดตั้ง ในขณะนี้มีอยู่ 2 เวอร์ชันให้เลือกคือ 
+1. [http://wiki.ros.org/kinetic/Installation](ROS Kinetic Kame) และ 
+2. [http://wiki.ros.org/melodic/Installation](ROS Melodic Morenia)
