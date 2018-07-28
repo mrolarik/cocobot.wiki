@@ -21,3 +21,4 @@ CocoBot เป็นหุ่นยนต์ที่ออกแบบให้
   
 ![CocoBot](https://github.com/mrolarik/cocobot/blob/master/cocobot-image/cocobot-04.jpg "CocoBot")
 
+![NodeMCU-Arduino](https://4.bp.blogspot.com/-bT13NQ211xs/WHOflVdjzsI/AAAAAAAAASo/rSm0YJPKGmkc2-ovMFI_v3WdygbmOI4CwCLcB/s400/nodeMCU-logo-300x300.png)
