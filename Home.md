@@ -13,6 +13,7 @@ CocoBot เป็นหุ่นยนต์ที่ออกแบบให้
   
 ## Program - Raspberry Pi (RPi)
 * [Installing ROS Kinetic on the Raspberry Pi](https://github.com/mrolarik/cocobot/wiki/Installing-ROS-Kinetic-on-the-Raspberry-Pi)
+* [ทดสอบการทำงานของ Turtlesim](https://github.com/mrolarik/cocobot/wiki/%E0%B8%97%E0%B8%94%E0%B8%AA%E0%B8%AD%E0%B8%9A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B8%B3%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%87-turtlesim)
 
 ![ROS Kinetic Kame](https://raw.githubusercontent.com/ros-infrastructure/artwork/master/distributions/kinetic.png)  
   
