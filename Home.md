@@ -14,6 +14,8 @@ CocoBot เป็นหุ่นยนต์ที่ออกแบบให้
 ## Program - Raspberry Pi (RPi)
 * [Installing ROS Kinetic on the Raspberry Pi](https://github.com/mrolarik/cocobot/wiki/Installing-ROS-Kinetic-on-the-Raspberry-Pi)
 
+![ROS Kinetic Kame](https://raw.githubusercontent.com/ros-infrastructure/artwork/master/distributions/kinetic.png)  
+  
 ## Program - NodeMCU/ESP8266
 * [using Blynk application to control NodeMCU ESP8266](https://github.com/mrolarik/cocobot/wiki/using-Blynk-application-to-control-NodeMCU-ESP8266)  
   
