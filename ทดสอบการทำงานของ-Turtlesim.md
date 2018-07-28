@@ -29,6 +29,10 @@ $ rostopic echo /turtle1/pose
 $ rosrun rqt_graph rqt_graph
 ```
 ![rqt_graph](https://github.com/mrolarik/cocobot/blob/master/cocobot-image/turtlesim/turtlesim-06-rqt_graph.png)
-  
+* หากต้องการให้แสดงค่าทางสถิติ ให้พิมพ์คำสั่งต่อไปนี้
+```
+$ rosparam set enable_statistics true
+```
+    
 * ดูรายละเอียด Turtlesim เพิ่มเติมได้จากเว็บไซต์ http://wiki.ros.org/turtlesim
 * ดูวิดีโอการทำงานของ Turtlesim ได้จาก youtube https://www.youtube.com/watch?v=PlS6YCu5CT4&t=84s
