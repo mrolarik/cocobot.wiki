@@ -23,6 +23,8 @@ $ rostopic echo /turtle1/cmd_vel
 ```
 $ rostopic echo /turtle1/pose
 ```
+![pose](https://github.com/mrolarik/cocobot/blob/master/cocobot-image/turtlesim/turtlesim-05-pose.png)
+
 * สามารถเปิด GUI เพื่อแสดงกราฟแสดงการทำงานของ package (pkg) 
 
 ```
