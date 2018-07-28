@@ -84,3 +84,8 @@ sudo apt-get install python-rosinstall python-rosinstall-generator python-wstool
 ```
 roscore
 ```
+
+* ดังนั้น หากติดตั้ง ROS เสร็จสิ้น และไม่พบปัญญหา (error) จะสามารถจำลอง Server ของ ROS ได้ดังตัวอย่างต่อไปนี้  
+หน้าจอ Terminal แสดงการทำงานของ roscore  
+![roscore](https://myrobod.files.wordpress.com/2018/02/ros_test_1.png?w=723)
+
