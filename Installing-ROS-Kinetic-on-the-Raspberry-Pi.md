@@ -1,4 +1,6 @@
-* ตัวอย่างนี้ ได้ทดสอบการติดตั้ง ROS (Robot Operating System) เวอร์ชัน Kinetic ลงไปบน Raspberry Pi (RPi) 
+ตัวอย่างนี้ ได้ทดสอบการติดตั้ง ROS (Robot Operating System) เวอร์ชัน Kinetic ลงไปบน Raspberry Pi (RPi) 
+
+## เตรียมความพร้อมก่อนติดตั้ง ROS
 * สิ่งที่ต้องเตรียมความพร้อมคือ การติดตั้ง Linux เวอร์ชันที่สามารถทำงานบน ARM processor เช่น Ubuntu Mate (https://ubuntu-mate.org/),  Raspbian (https://www.raspberrypi.org/downloads/raspbian/), Xubuntu และ Lubuntu (http://ubuntu-pi-flavour-maker.org/download/) ลงไปบน SD Card
 * สำหรับวิธีการติดตั้ง Ubuntu ลงไปบน SD Card หากใช้ MacOs เป็น OS ที่ใช้สำหรับติดตั้ง สามารถโหลดโปรแกรม apple Pi Baker โดยอ่านขั้นตอนวิธีได้จากบทความ [apple Pi Baker](https://github.com/mrolarik/simple-iot/wiki/applePi-Baker)
 * หากเลือกติดตั้ง Ubuntu Mate ลงไปบน SD Card สามารถอ่านขั้นตอนได้จากบทความ [Installing Ubuntu Mate on Raspberry Pi](https://github.com/mrolarik/simple-iot/wiki/Installing-Ubuntu-Mate-on-Raspberry-Pi)
