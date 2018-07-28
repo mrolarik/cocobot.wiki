@@ -24,3 +24,63 @@
 * เมื่อคลิกเข้าไปตามลำดับจะเจอวิธีการติดตั้ง ROS อย่างละเอียด
 
 ## ขั้นตอนในการติดตั้ง ROS Kinetic Kame
+เปิด Terminal และพิมพ์คำสั่งต่าง ๆ ดังต่อไปนี้ (หรือ copy คำสั่งและนำไป paste ที่ Terminal ได้เลย)
+1. Setup your sources.list - เซ็ตอัพไฟล์ sources.list โดยใช้คำสั่ง
+```
+sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
+```
+2. Setup your keys - กำหนหค่า key ที่ใช้ในการติดตั้ง
+```
+sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-key 421C365BD9FF1F717815A3895523BAEEB01FA116
+```
+3. Installation - ทำการติดตั้ง
+* ทำการ update ไฟล์ respository ของระบบ Linux ให้เป็นปัจจุบัน
+```
+sudo apt-get update
+```
+* เลือกติดตั้ง ROS แบบ Desktop-Full Install โดยการติดตั้งแบบ Full จะติดตั้งโปรแกรมต่าง ๆ ที่จำเป็น เช่น ROW, rqt, rviz, robot-generic libraries, 2D/3D simulators, navigation และ 2D/3D perception 
+```
+sudo apt-get install ros-kinetic-desktop-full
+```
+* ในกรณีที่ติดตั้งเสร็จสิ้น และไม่สามารถใช้งานบาง package ได้ สามารถติดตั้ง package (Individual Package) เพิ่มเติมได้ ด้วยคำสั่ง ดังต่อไปนี้ (โดย PACKAGE คือชื่อของ PACKAGE ที่ต้องการติดตั้งเพิ่มเติม)
+```
+sudo apt-get install ros-kinetic-PACKAGE
+```
+ตัวอย่างเช่น
+```
+sudo apt-get install ros-kinetic-slam-gampping
+```
+* เมื่อติดตั้ง ROS เสร็จเรียบร้อย สามารถค้นหา package ที่สามารถใช้งานได้ (Find available package) ด้วยคำสั่ง
+```
+apt-cache search ros-kinetic
+```
+4. Initialize rosdep - ก่อนที่จะสามารถใช้ ROS ได้นั้นจะต้อง initialize rosdep เสียก่อน 
+```
+sudo rosdep init
+```
+จากนั้นให้พิมพ์คำสั่ง
+```
+rosdep update
+```
+5. Environment setup - เซ็ทอัพสภาพแวดล้อมของระบบ
+```
+echo "source /opt/ros/kinetic/setup.bash" >> ~/.bashrc
+```
+จากนั้นพิมพ์คำสั่ง
+```
+source ~/.bashrc
+```
+หรือ 
+```
+source /opt/ros/kinetic/setup.bash
+```
+6. Dependencies for building packages - สำหรับการสร้าง ROS package (building ROS package) ต้องติดตั้ง tool เพิ่มเติม ดังนี้
+```
+sudo apt-get install python-rosinstall python-rosinstall-generator python-wstool build-essential
+```
+
+## ทดสอบการทำงานของ ROS
+จากขั้นตอนที่ 1 - 6 เป็นกระบวนการในการติดตั้ง ROS หากติดตั้งเสร็จเรียบร้อยสามารถทดสอบการทำงานของ ROS โดยพิมพ์คำสั่งดังต่อไปนี้
+```
+roscore
+```
