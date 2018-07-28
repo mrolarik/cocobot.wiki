@@ -36,3 +36,4 @@ $ rosparam set enable_statistics true
     
 * ดูรายละเอียด Turtlesim เพิ่มเติมได้จากเว็บไซต์ http://wiki.ros.org/turtlesim
 * ดูวิดีโอการทำงานของ Turtlesim ได้จาก youtube https://www.youtube.com/watch?v=PlS6YCu5CT4&t=84s
+* ดูรายละเอียดการทำงานของ rqt_graph เพิ่มเติมได้จากเว็บไซต์ http://wiki.ros.org/rqt_graph
