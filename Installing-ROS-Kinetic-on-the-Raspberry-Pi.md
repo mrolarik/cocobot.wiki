@@ -18,3 +18,9 @@
 * เริ่มต้นให้เข้าไปที่เว็บไซต์ http://wiki.ros.org/ROS/Installation เพื่อเลือกเวอร์ชันของ ROS ที่จะติดตั้ง ในขณะนี้มีอยู่ 2 เวอร์ชันให้เลือก
 1. [ROS Kinetic Kame](http://wiki.ros.org/kinetic/Installation)
 2. [ROS Melodic Morenia](http://wiki.ros.org/melodic/Installation)
+
+* ในกรณีนี้ให้เลือกติดตั้ง ROS Kinetic Kame (http://wiki.ros.org/kinetic/Installation)
+* จากนั้นให้เลือก Platform โดยคลิกเลือกที่ Ubuntu (http://wiki.ros.org/kinetic/Installation/Ubuntu)
+* เมื่อคลิกเข้าไปตามลำดับจะเจอวิธีการติดตั้ง ROS อย่างละเอียด
+
+## ขั้นตอนในการติดตั้ง ROS Kinetic Kame
