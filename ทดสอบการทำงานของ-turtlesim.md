@@ -16,5 +16,5 @@ $ rosrun turtlesim turtle_teleop_key
 ![turtle_teleop_key](https://github.com/mrolarik/cocobot/blob/master/cocobot-image/turtlesim/turtlesim-03.png)
 
   
-ดูรายละเอียด Turtlesim เพิ่มเติมได้จากเว็บไซต์ http://wiki.ros.org/turtlesim
-ดูวิดีโอการทำงานของ Turtlesim ได้จาก youtube https://www.youtube.com/watch?v=PlS6YCu5CT4&t=84s
+* ดูรายละเอียด Turtlesim เพิ่มเติมได้จากเว็บไซต์ http://wiki.ros.org/turtlesim
+* ดูวิดีโอการทำงานของ Turtlesim ได้จาก youtube https://www.youtube.com/watch?v=PlS6YCu5CT4&t=84s
