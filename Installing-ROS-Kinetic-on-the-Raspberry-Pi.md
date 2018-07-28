@@ -1,0 +1,2 @@
+* ตัวอย่างนี้ ได้ทดสอบการติดตั้ง ROS (Robot Operating System) เวอร์ชัน Kinetic ลงไปบน Raspberry Pi (RPi) 
+* สิ่งที่ต้องเตรียมความพร้อมคือ การติดตั้ง Linux เวอร์ชันที่สามารถทำงานบน ARM processor เช่น Ubuntu Mate (https://ubuntu-mate.org/),  Raspbian (https://www.raspberrypi.org/downloads/raspbian/), Xubuntu และ Lubuntu (http://ubuntu-pi-flavour-maker.org/download/)
