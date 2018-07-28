@@ -91,3 +91,8 @@ roscore
 
 ## บทความเกี่ยวกับ ROS ภาษาไทย
 * https://myrobod.wordpress.com/
+* [คำที่ควรรู้ก่อนใช้ ROS](https://myrobod.wordpress.com/2018/02/24/ros-3-%E0%B8%84%E0%B8%B3%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%84%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B9%83%E0%B8%8A%E0%B9%89-ros/)
+* [ติดตั้ง ROS Kinetic และการสร้าง Workspace](https://myrobod.wordpress.com/2017/06/21/%E0%B8%AA%E0%B8%AD%E0%B8%99%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87-ros-kinetic/)
+* [ติดตั้ง ROS ผ่าน script](https://myrobod.wordpress.com/2018/02/24/ros-1-%E0%B8%AA%E0%B8%AD%E0%B8%99%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87-ros-kinetic-script/)
+* [เริ่มต้น Arduino กับ ROS](https://myrobod.wordpress.com/2018/02/09/ros-arduino1-%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%95%E0%B9%89%E0%B8%99-arduino-%E0%B8%81%E0%B8%B1%E0%B8%9A-ros/)
+* [ROS Arduino - Hello world](https://myrobod.wordpress.com/2018/02/09/ros-arduino2-hello-world-%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87-publisher/)
